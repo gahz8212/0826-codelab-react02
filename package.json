@@ -1,0 +1,28 @@
+{
+  "name": "0826-codelab-react02",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gahz8212/0826-codelab-react02.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/gahz8212/0826-codelab-react02/issues"
+  },
+  "homepage": "https://github.com/gahz8212/0826-codelab-react02#readme",
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.3"
+  }
+}
